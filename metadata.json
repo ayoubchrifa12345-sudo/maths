@@ -1,0 +1,6 @@
+{
+  "name": "Collection Baccalauréat Tunisie — Mathématiques (Tomes I & II)",
+  "description": "Collection éditoriale complète de mathématiques pour le Baccalauréat tunisien : Tome 1 (Section Mathématiques) et Tome 2 (Section Sciences Expérimentales), incluant cours exhaustifs, exercices en 5 niveaux, section Lycée Pilote, examens blancs et corrigés intégraux.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
